@@ -7,3 +7,4 @@ EarthsPurity = 8000;
 
 // Variables para el sistema de pureza (control manual)
 max_purity = 8000;
+

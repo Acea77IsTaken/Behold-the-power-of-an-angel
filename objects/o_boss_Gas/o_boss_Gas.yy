@@ -3,8 +3,8 @@
   "resourceVersion": "1.0",
   "name": "o_boss_Gas",
   "spriteId": {
-    "name": "s_boss_gas",
-    "path": "sprites/s_boss_gas/s_boss_gas.yy",
+    "name": "s_MiniBoss_gas",
+    "path": "sprites/s_MiniBoss_gas/s_MiniBoss_gas.yy",
   },
   "solid": false,
   "visible": true,
@@ -31,6 +31,7 @@
     {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":0,"collisionObjectId":null,},
     {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":3,"collisionObjectId":null,},
     {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":1,"collisionObjectId":null,},
+    {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":2,"collisionObjectId":null,},
   ],
   "properties": [],
   "overriddenProperties": [],

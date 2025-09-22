@@ -4,9 +4,11 @@ function c_swordAndShield(){
 
 if (keyboard_check(ord("K")) and canAttack)
 {
-		instance_create_layer(x,y-(sprite_height/2)-30,"att",o_sword_att)
+		attack = instance_create_layer(x,y-(sprite_height/2)+50,"att",o_sword_att)
 		alarm[0] = swordCooldown;
 		canAttack = false;
+		attack.image_yscale = 0.8
+		attack.image_xscale = 0.8
 }
 
 if (keyboard_check(ord("L")) and canAttack)

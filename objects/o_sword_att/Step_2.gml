@@ -3,5 +3,5 @@
 
 x = o_uriel.x;
 
-y = o_uriel.y-(o_uriel.sprite_height/2)-30;
+y = o_uriel.y-(o_uriel.sprite_height/2)+50;
 

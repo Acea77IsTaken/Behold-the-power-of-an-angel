@@ -35,9 +35,10 @@ if (direction >= 360) direction -= 360;
 
 
 if (bounced) {
-
     speed = 2.5 + random(1);
-
 }
 
 
+
+// Spawneo de nubes de gas:
+// El intervalo se programa dentro de Alarm_0 al dispararse.

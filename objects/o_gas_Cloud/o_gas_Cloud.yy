@@ -2,7 +2,10 @@
   "resourceType": "GMObject",
   "resourceVersion": "1.0",
   "name": "o_gas_Cloud",
-  "spriteId": null,
+  "spriteId": {
+    "name": "s_gas",
+    "path": "sprites/s_gas/s_gas.yy",
+  },
   "solid": false,
   "visible": true,
   "managed": true,
@@ -21,7 +24,12 @@
   "physicsStartAwake": true,
   "physicsKinematic": false,
   "physicsShapePoints": [],
-  "eventList": [],
+  "eventList": [
+    {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":3,"collisionObjectId":null,},
+    {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":0,"collisionObjectId":null,},
+    {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":4,"collisionObjectId":{"name":"o_parry","path":"objects/o_parry/o_parry.yy",},},
+    {"resourceType":"GMEvent","resourceVersion":"1.0","name":"","isDnD":false,"eventNum":0,"eventType":4,"collisionObjectId":{"name":"o_uriel","path":"objects/o_uriel/o_uriel.yy",},},
+  ],
   "properties": [],
   "overriddenProperties": [],
   "parent": {

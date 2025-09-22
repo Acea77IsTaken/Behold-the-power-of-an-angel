@@ -39,3 +39,22 @@ function restore_purity(amount) {
 function get_purity_percentage() {
     return EarthsPurity / 8000;
 }
+
+// Funciones para controlar el efecto de gas suave
+function activate_gas_effect() {
+    if (instance_exists(o_Game_Manager)) {
+        o_Game_Manager.gas_effect_target = 1;
+    }
+}
+
+function deactivate_gas_effect() {
+    if (instance_exists(o_Game_Manager)) {
+        o_Game_Manager.gas_effect_target = 0;
+    }
+}
+
+function set_gas_effect_intensity(intensity) {
+    if (instance_exists(o_Game_Manager)) {
+        o_Game_Manager.gas_effect_target = clamp(intensity, 0, 1);
+    }
+}
