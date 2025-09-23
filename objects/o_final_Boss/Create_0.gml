@@ -7,9 +7,10 @@
 
 //stats
 
-hp = 500;
+hp = 1000;
+hit = 0;
 
-
+state = "stage1";
 
 
 //idle animation
@@ -20,3 +21,5 @@ idle_amplitude = 4;
 idle_speed = 0.02;      
 
 idle_current_y = y;  
+
+alarm[0]=60

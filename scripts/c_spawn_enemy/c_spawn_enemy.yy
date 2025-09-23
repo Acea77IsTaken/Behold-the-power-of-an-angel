@@ -1,7 +1,7 @@
 {
   "resourceType": "GMScript",
   "resourceVersion": "1.0",
-  "name": "c_purity_control",
+  "name": "c_spawn_enemy",
   "isDnD": false,
   "isCompatibility": false,
   "parent": {

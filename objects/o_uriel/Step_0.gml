@@ -12,3 +12,9 @@ switch (act)
 		c_Bow()
 	break;
 }
+
+if (knockback_timer > 0) {
+    x += knockback_x;
+    y += knockback_y;
+    knockback_timer -= 1;
+}
